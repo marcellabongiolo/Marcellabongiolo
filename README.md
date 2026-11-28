@@ -48,12 +48,15 @@ A selection of hands-on projects, with links to their code, documentation, and a
 
 ### Selected implemented projects
 
-| Project | What to review |
-|---|---|
-| [FinTrack](https://github.com/marcellabongiolo/fintrack) | React/TypeScript finance interface with transaction management and tests. [Live demo](https://marcellabongiolo.github.io/fintrack/). |
-| [Swiss Company Intelligence](https://github.com/marcellabongiolo/swiss-company-intelligence) | Explainable screening pipeline and Streamlit dashboard using synthetic demo data. |
-| [SLADeck](https://github.com/marcellabongiolo/SLADeck) | Local multi-tenant operations MVP with tested account onboarding, SLA policies and request workflows. |
-| [AI 4D](https://github.com/marcellabongiolo/ai-4d) | Interactive geometry visualization and experimental temporal-analysis API. |
+| Project | Engineering focus | Review |
+|---|---|---|
+| [SLADeck](https://github.com/marcellabongiolo/SLADeck) | Multi-tenant operations MVP; FastAPI, PostgreSQL, Redis, Celery and Next.js | [Architecture](https://github.com/marcellabongiolo/SLADeck/blob/main/docs/architecture.md) · Local setup |
+| [Swiss Company Intelligence](https://github.com/marcellabongiolo/swiss-company-intelligence) | Python data validation, robust anomaly detection and explainable screening | [Streamlit demo](https://swiss-company-intelligence-izcrwdlw9gepzap2dd85c3.streamlit.app/) · Synthetic data |
+| [FinTrack](https://github.com/marcellabongiolo/fintrack) | React/TypeScript frontend, financial calculations, accessibility and browser persistence | [Live demo](https://marcellabongiolo.github.io/fintrack/) · [Checks](https://github.com/marcellabongiolo/fintrack/actions) |
+| [AI 4D](https://github.com/marcellabongiolo/ai-4d) | Interactive 4D geometry and experimental temporal prediction API | [Static visualization](https://marcellabongiolo.github.io/ai-4d/) · API runs locally |
+| [Distributed Cache Lab](https://github.com/marcellabongiolo/distributed-cache-lab) | Python LRU cache, amortized O(1) operations and unit tests | Local in-memory learning lab, not a distributed service |
+
+Public demos are linked where documented by the repositories; local MVPs include reproducible setup instructions.
 
 [Visit my portfolio](https://marcellabongiolo.github.io/portfolio-app/). Small exercises and forks are supplementary learning material; a fork by itself is not evidence of an original implementation.
 
