@@ -17,11 +17,60 @@
 
 # Marcella Bongiolo
 
-**Aspiring Software Engineer · Python · Full-Stack Projects · Testing & Architecture**
+**Aspiring Software Engineer | Python · Full-Stack Development · AI Observability**
 
 I build and document software projects to turn engineering concepts into working systems. My portfolio includes an **AI-agent observability platform**, a **personal finance application**, and experiments in **data analysis, operations workflows, and interactive visualization**.
 
 I'm developing my skills through hands-on implementation, automated tests, documentation, and iterative improvements. These are **personal and educational projects**, not claims of professional industry experience.
+
+## Featured Projects
+
+A selection of hands-on projects, with links to their code, documentation, and available demos. Each project highlights a different engineering challenge.
+
+### Featured engineering project · AgentTrace
+
+<p align="center">
+  <a href="https://github.com/marcellabongiolo/AgentTrace">
+    <img src="https://raw.githubusercontent.com/marcellabongiolo/Marcellabongiolo/main/assets/agenttrace-observability-animated.svg" alt="Animated AgentTrace architecture: Python SDK, FastAPI, SQLite, Next.js and telemetry flow" width="92%" />
+  </a>
+</p>
+
+**[Explore AgentTrace](https://github.com/marcellabongiolo/AgentTrace)** — my featured end-to-end engineering project.
+
+- **Instrumentation:** Python SDK records structured traces, spans, events, and errors.
+- **Backend and data:** FastAPI ingestion/query endpoints with SQLite persistence.
+- **Interface:** Next.js/TypeScript dashboard for filtering and inspecting traces.
+- **Diagnostics:** first observable divergence, tool and context findings, successful-trace comparison, failure clustering, retries and timeouts.
+- **Quality:** automated Python and React tests, linting, CI, Docker-based local setup and maintainer-confirmed manual demo checks.
+- **Technical walkthrough:** [Failure diagnostics guide](https://github.com/marcellabongiolo/AgentTrace/blob/main/docs/failure-diagnostics.md).
+
+**Status:** completed local portfolio MVP; the animation illustrates the architecture rather than a live hosted service.
+
+### Selected implemented projects
+
+| Project | What to review |
+|---|---|
+| [FinTrack](https://github.com/marcellabongiolo/fintrack) | React/TypeScript finance interface with transaction management and tests. [Live demo](https://marcellabongiolo.github.io/fintrack/). |
+| [Swiss Company Intelligence](https://github.com/marcellabongiolo/swiss-company-intelligence) | Explainable screening pipeline and Streamlit dashboard using synthetic demo data. |
+| [SLADeck](https://github.com/marcellabongiolo/SLADeck) | Local multi-tenant operations MVP with tested account onboarding, SLA policies and request workflows. |
+| [AI 4D](https://github.com/marcellabongiolo/ai-4d) | Interactive geometry visualization and experimental temporal-analysis API. |
+
+[Visit my portfolio](https://marcellabongiolo.github.io/portfolio-app/). Small exercises and forks are supplementary learning material; a fork by itself is not evidence of an original implementation.
+
+### Planetary Weight Calculator · Python
+
+<p align="center">
+  <a href="https://github.com/marcellabongiolo/peso_planetas.py">
+    <img src="https://raw.githubusercontent.com/marcellabongiolo/Marcellabongiolo/main/assets/solar-system-aurora-curtains.svg" alt="Animated miniature Solar System with the Sun, eight orbiting planets, a luminous Earth and aurora" width="78%" />
+  </a>
+</p>
+Explore the [Planetary Weight Calculator](https://github.com/marcellabongiolo/peso_planetas.py), a Python exercise that calculates weight equivalents across Solar System bodies. The animation is a visual illustration of the project.
+
+### NEXUS — Intelligent Systems Lab
+
+An interactive personal laboratory exploring **software engineering, artificial intelligence, cloud computing and system architecture**.
+
+[Explore NEXUS](./projects/nexus-intelligent-systems/)
 
 ## Current Focus
 
@@ -53,53 +102,6 @@ Explore my projects in a futuristic, animated 3D-inspired interface: **[Open Mar
 <p align="center">
   <img src="https://marcellabongiolo.github.io/Marcellabongiolo/assets/featured-projects-dimensional.svg?v=black-graphite-20261111-2" alt="Featured projects: AgentTrace, FinTrack, Swiss Company Intelligence, SLADeck and AI 4D" width="100%" />
 </p>
-
-## Projects
-
-A selection of hands-on projects, with links to their code, documentation, and available demos. Each project highlights a different engineering challenge.
-
-### Featured engineering project · AgentTrace
-
-<p align="center">
-  <a href="https://github.com/marcellabongiolo/AgentTrace">
-    <img src="https://raw.githubusercontent.com/marcellabongiolo/Marcellabongiolo/main/assets/agenttrace-observability-animated.svg" alt="Animated AgentTrace architecture: Python SDK, FastAPI, SQLite, Next.js and telemetry flow" width="92%" />
-  </a>
-</p>
-
-**[Explore AgentTrace](https://github.com/marcellabongiolo/AgentTrace)** — my featured end-to-end engineering project.
-
-- **Instrumentation:** Python SDK records structured traces, spans, events, and errors.
-- **Backend and data:** FastAPI ingestion/query endpoints with SQLite persistence.
-- **Interface:** Next.js/TypeScript dashboard for filtering and inspecting traces.
-- **Quality:** automated Python and React tests, linting, CI, and Docker-based local setup.
-
-**Status:** completed local portfolio MVP; the animation illustrates the architecture rather than a live hosted service.
-
-### Selected implemented projects
-
-| Project | What to review |
-|---|---|
-| [FinTrack](https://github.com/marcellabongiolo/fintrack) | React/TypeScript finance interface with transaction management and tests. [Live demo](https://marcellabongiolo.github.io/fintrack/). |
-| [Swiss Company Intelligence](https://github.com/marcellabongiolo/swiss-company-intelligence) | Explainable screening pipeline and Streamlit dashboard using synthetic demo data. |
-| [SLADeck](https://github.com/marcellabongiolo/SLADeck) | Local multi-tenant operations MVP with tested account onboarding, SLA policies and request workflows. |
-| [AI 4D](https://github.com/marcellabongiolo/ai-4d) | Interactive geometry visualization and experimental temporal-analysis API. |
-
-[Visit my portfolio](https://marcellabongiolo.github.io/portfolio-app/). Small exercises and forks are supplementary learning material; a fork by itself is not evidence of an original implementation.
-
-### Planetary Weight Calculator · Python
-
-<p align="center">
-  <a href="https://github.com/marcellabongiolo/peso_planetas.py">
-    <img src="https://raw.githubusercontent.com/marcellabongiolo/Marcellabongiolo/main/assets/solar-system-aurora-curtains.svg" alt="Animated miniature Solar System with the Sun, eight orbiting planets, a luminous Earth and aurora" width="78%" />
-  </a>
-</p>
-Explore the [Planetary Weight Calculator](https://github.com/marcellabongiolo/peso_planetas.py), a Python exercise that calculates weight equivalents across Solar System bodies. The animation is a visual illustration of the project.
-
-### NEXUS — Intelligent Systems Lab
-
-An interactive personal laboratory exploring **software engineering, artificial intelligence, cloud computing and system architecture**.
-
-[Explore NEXUS](./projects/nexus-intelligent-systems/)
 
 ## Engineering Approach
 
