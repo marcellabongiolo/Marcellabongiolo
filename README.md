@@ -1,5 +1,5 @@
 # Marcella Bongiolo
 
-Sou Marcella Bongiolo, futura estudante de Engenharia de Software.
+I'm Marcella Bongiolo, a future Software Engineering student.
 
-[Portfólio](https://marcellabongiolo.github.io/portfolio-app/) · [LinkedIn](https://www.linkedin.com/in/marcella-bongiolo-68441a354/) · [E-mail](mailto:marcellabongioloemili@gmail.com)
+[Portfolio](https://marcellabongiolo.github.io/portfolio-app/) · [LinkedIn](https://www.linkedin.com/in/marcella-bongiolo-68441a354/) · [Email](mailto:marcellabongioloemili@gmail.com)
