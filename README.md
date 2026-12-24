@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marcellabongiolo/Marcellabongiolo/main/assets/banner-name-vector-compact-v2.svg" alt="Marcella Bongiolo — Software Engineering; Python, TypeScript, web development, data, testing and architecture" width="100%" />
-</p>
-
-<p align="center">
   <a href="#featured-projects">Featured projects</a> ·
   <a href="https://marcellabongiolo.github.io/portfolio-app/">Portfolio</a> ·
   <a href="#engineering-approach">Engineering approach</a> ·
@@ -23,12 +19,6 @@ A selection of hands-on projects, with links to their code, documentation, and a
 
 ### Featured engineering project · AgentTrace
 
-<p align="center">
-  <a href="https://github.com/marcellabongiolo/AgentTrace">
-    <img src="https://raw.githubusercontent.com/marcellabongiolo/Marcellabongiolo/main/assets/agenttrace-observability-animated.svg" alt="Animated AgentTrace architecture: Python SDK, FastAPI, SQLite, Next.js and telemetry flow" width="85%" />
-  </a>
-</p>
-
 **[Explore AgentTrace](https://github.com/marcellabongiolo/AgentTrace)** — my featured end-to-end engineering project.
 
 - **Instrumentation:** Python SDK records structured traces, spans, events, and errors.
@@ -38,7 +28,7 @@ A selection of hands-on projects, with links to their code, documentation, and a
 - **Quality:** automated Python and React tests, linting, CI, Docker-based local setup and maintainer-confirmed manual demo checks.
 - **Technical walkthrough:** [Failure diagnostics guide](https://github.com/marcellabongiolo/AgentTrace/blob/main/docs/failure-diagnostics.md).
 
-**Status:** completed local portfolio MVP; the animation illustrates the architecture rather than a live hosted service.
+**Status:** completed local portfolio MVP.
 
 ### Selected implemented projects
 
@@ -58,12 +48,7 @@ Public demos are linked where documented by the repositories; local MVPs include
 
 ### Planetary Weight Calculator · Python
 
-<p align="center">
-  <a href="https://github.com/marcellabongiolo/peso_planetas.py">
-    <img src="https://raw.githubusercontent.com/marcellabongiolo/Marcellabongiolo/main/assets/solar-system-aurora-curtains.svg" alt="Animated miniature Solar System with the Sun, eight orbiting planets, a luminous Earth and aurora" width="58%" />
-  </a>
-</p>
-Explore the [Planetary Weight Calculator](https://github.com/marcellabongiolo/peso_planetas.py), a Python exercise that calculates weight equivalents across Solar System bodies. The animation is a visual illustration of the project.
+Explore the [Planetary Weight Calculator](https://github.com/marcellabongiolo/peso_planetas.py), a Python exercise that calculates weight equivalents across Solar System bodies. 
 
 ### NEXUS — Intelligent Systems Lab
 
@@ -82,25 +67,17 @@ My approach is to **build → test → document → improve**.
 
 ## Technologies & Concepts I'm Exploring
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,html,css,git&theme=dark" alt="Python, JavaScript, TypeScript, React, HTML, CSS and Git" />
-</p>
-
 **Used in portfolio projects:** Python, JavaScript/TypeScript, React/Next.js, FastAPI, HTML/CSS, SQLite, Git, and GitHub Actions.
 
 **Currently strengthening:** algorithms, SQL, object-oriented design, automated testing, code quality, and CI/CD.
 
 **Exploring next:** cloud infrastructure, platform engineering, distributed systems, and AI systems.
 
-*The icons above represent technologies I use or study—not a claim of expert proficiency.*
+**
 
 ## Interactive Engineering Universe
 
 Explore my projects in a futuristic, animated 3D-inspired interface: **[Open Marcella's Engineering Universe](https://marcellabongiolo.github.io/Marcellabongiolo/)**.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/marcellabongiolo/Marcellabongiolo/main/assets/featured-projects-dimensional.svg" alt="Featured projects: AgentTrace, FinTrack, Swiss Company Intelligence, SLADeck and AI 4D" width="100%" />
-</p>
 
 ## Engineering Approach
 
@@ -117,24 +94,11 @@ I'm continuing to strengthen software engineering fundamentals while exploring *
 
 ## GitHub Activity
 
-<p align="center">
-  <a href="https://github.com/marcellabongiolo?tab=overview">
-    <img src="https://img.shields.io/badge/VIEW-MY%20GITHUB%20ACTIVITY-394252?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub activity and contribution graph" />
-  </a>
-  <a href="https://github.com/marcellabongiolo?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-394252?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
-  </a>
-</p>
-
-For an up-to-date view of my work, see my [contribution history](https://github.com/marcellabongiolo?tab=overview) and [repositories](https://github.com/marcellabongiolo?tab=repositories). These links use GitHub's own pages instead of potentially unreliable third-party statistics images.
+For an up-to-date view of my work, see my [contribution history](https://github.com/marcellabongiolo?tab=overview) and [repositories](https://github.com/marcellabongiolo?tab=repositories). 
 
 ## Contact
 
-<p align="center">
-  <a href="https://github.com/marcellabongiolo"><img src="https://img.shields.io/badge/GITHUB-MARCELLABONGIOLO-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Marcella Bongiolo" /></a>
-  <a href="https://www.linkedin.com/in/marcella-bongiolo-68441a354/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Marcella Bongiolo" /></a>
-  <a href="mailto:marcellabongioloemili@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND%20A%20MESSAGE-394252?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Marcella Bongiolo" /></a>
-</p>
+[GitHub](https://github.com/marcellabongiolo) · [LinkedIn](https://www.linkedin.com/in/marcella-bongiolo-68441a354/) · [Email](mailto:marcellabongioloemili@gmail.com)
 
 ---
 
